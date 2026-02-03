@@ -2,7 +2,6 @@
 
 
 
-```markdown
 # Refactoring Exploratory Time-Series Analysis into a Reproducible Data Pipeline
 
 This repository demonstrates how an exploratory time-series analysis workflow can be refactored into a modular, reproducible data engineering pipeline.
