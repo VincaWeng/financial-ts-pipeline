@@ -1,0 +1,26 @@
+paths:
+  raw_csv: "data/raw_sample.csv"
+  cleaned_parquet: "outputs/cleaned.parquet"
+  features_parquet: "outputs/features.parquet"
+  splits_json: "outputs/splits.json"
+  metrics_json: "outputs/metrics.json"
+  model_metrics_json: "outputs/model_metrics.json"
+  report_md: "outputs/report.md"
+
+schema:
+  date_col: "date"
+  target_col: "close"
+  extra_cols: ["volume"]
+
+features:
+  lags: [1, 2, 5]
+  rolling_windows: [3, 5]
+
+split:
+  train_ratio: 0.7
+  val_ratio: 0.15
+  test_ratio: 0.15
+
+model:
+  type: "linear_regression"
+  predict_horizon: 1  # predict next day's close
