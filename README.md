@@ -149,14 +149,12 @@ These checks are written to `metrics.json`.
 
 ---
 
+
 ## What This Project Demonstrates
 
 This project is not about building a sophisticated forecasting model.
 
-It demonstrates the ability to:
-
-> Transform exploratory analysis into a structured, repeatable, and validated data pipeline suitable for real-world analytics and data engineering workflows.
-```
+Instead, it demonstrates the ability to transform exploratory time-series analysis into a structured, repeatable, and validated data pipeline suitable for real-world analytics and data engineering workflows.
 
 ---
 
